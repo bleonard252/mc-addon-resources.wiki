@@ -1,0 +1,2 @@
+# Special Properties
+Special properties:star: are properties that only work under specific circumstances. These are explained here, but are listed with a " :star: " anywhere else they're named, such as [[Control Properties]].
