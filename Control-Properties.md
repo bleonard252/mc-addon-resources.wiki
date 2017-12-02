@@ -20,5 +20,8 @@ Within the name field (`"name@inherit": { ...`), you can add one other control a
 | `bindings` | Array [x, Object] | <sup>[Yet to be updated.]</sup> |
 | `max_size` | Array [2, Object] | Maximum size for dynamically expanding objects. |
 | `button_mappings` | Array [x, Object] | Button mappings<sup>[How does this work?]</sup>. |
+| `visible` | String or T/F | Conditions under which, or whether, the control is visible. |
+| `ignored` | String or T/F | Conditions under which, or whether, the control is ignored. |
 
-Sometimes, control properties begin with `$`: these properties relate to the control it was inherited from.
+
+Sometimes, control properties begin with `$`: these properties relate to the control it was inherited from, or variables.
